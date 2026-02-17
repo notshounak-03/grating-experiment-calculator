@@ -13,4 +13,4 @@ A Python calculator for grating experiment calculations including:
 
 ## Requirements
 - Python 3.x
-- No additional libraries needed!
+- No additional libraries needed
